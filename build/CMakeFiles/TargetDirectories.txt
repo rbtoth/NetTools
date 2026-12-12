@@ -1,0 +1,3 @@
+C:/Users/tothr/Desktop/C++/Github/netTools/build/CMakeFiles/NetTools.dir
+C:/Users/tothr/Desktop/C++/Github/netTools/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/tothr/Desktop/C++/Github/netTools/build/CMakeFiles/ZERO_CHECK.dir

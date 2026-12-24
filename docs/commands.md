@@ -1,0 +1,1 @@
+For command list use "nettools.exe --help"

@@ -9,11 +9,9 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Networking engine
+# Core library
 add_library(nettools_core
-    src/core/ip_address.cpp
-    src/core/subnet.cpp
-    src/core/calculator.cpp
+    src/core/ip_analyzer.cpp
 )
 
 target_include_directories(nettools_core
@@ -26,9 +24,14 @@ add_executable(nettools
     src/main.cpp
     src/cli/commands/ip_commands.cpp
     src/cli/commands/subnet_commands.cpp
-    src/cli/output/terminal_formatter.cpp
+)
+
+target_include_directories(nettools
+    PUBLIC
+        ${PROJECT_SOURCE_DIR}/include
 )
 
 target_link_libraries(nettools
-    PRIVATE nettools_core
+    PRIVATE
+        nettools_core
 )

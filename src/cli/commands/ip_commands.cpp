@@ -29,6 +29,7 @@ namespace NetTools::CLI
             }
             else{
                 std::cout << "Type: " << (NetTools::Core::isPrivate(options.address) ? "Private" : "Public") << '\n';
+                
             }
         });
     }
